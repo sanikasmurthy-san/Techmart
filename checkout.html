@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | TechMart</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>TechMart Checkout</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="cart.html">
+            <button>🛒 Cart</button>
+        </a>
+    </nav>
+
+</header>
+
+<main>
+
+<div class="checkout-container">
+
+<h2>Delivery Address</h2>
+
+<form id="checkout-form">
+
+<label>Full Name</label>
+<input type="text" id="name" required>
+
+<label>Phone Number</label>
+<input type="tel" id="phone" required>
+
+<label>Email</label>
+<input type="email" id="email" required>
+
+<label>House No / Street</label>
+<input type="text" id="street" required>
+
+<label>City</label>
+<input type="text" id="city" required>
+
+<label>State</label>
+<input type="text" id="state" required>
+
+<label>PIN Code</label>
+<input type="text" id="pincode" required>
+
+<h3>Payment Method</h3>
+
+<label>
+<input type="radio" name="payment" value="UPI" checked>
+UPI
+</label>
+
+<label>
+<input type="radio" name="payment" value="Card">
+Debit / Credit Card
+</label>
+
+<label>
+<input type="radio" name="payment" value="COD">
+Cash on Delivery
+</label>
+
+<br><br>
+
+<button type="submit">Place Order</button>
+
+</form>
+
+</div>
+
+</main>
+
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

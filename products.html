@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | TechMart</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>TechMart</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="cart.html">
+            <button id="cart-btn">
+                Cart (<span id="cart-count">0</span>)
+            </button>
+        </a>
+    </nav>
+</header>
+
+<main>
+
+<section class="products-page">
+
+    <h2>Our Products</h2>
+
+    <p class="products-intro">
+        Browse our collection of premium electronics designed to make your everyday life smarter and more convenient.
+    </p>
+
+    <div class="product-list">
+
+        <div class="product-card">
+            <img src="images/laptops.jpg.jpg" alt="Laptop">
+            <h3>Laptop</h3>
+            <p>Powerful laptops for work and gaming.</p>
+            <p><strong>₹59,999</strong></p>
+
+            <button class="add-to-cart"
+                data-name="Laptop"
+                data-price="59999">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/smartphones.jpg.jpg" alt="Smartphone">
+            <h3>Smartphone</h3>
+            <p>Latest smartphones from top brands.</p>
+            <p><strong>₹29,999</strong></p>
+
+            <button class="add-to-cart"
+                data-name="Smartphone"
+                data-price="29999">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/headphones.jpg.jpg" alt="Headphones">
+            <h3>Headphones</h3>
+            <p>Immersive sound for music lovers.</p>
+            <p><strong>₹9,999</strong></p>
+
+            <button class="add-to-cart"
+                data-name="Headphones"
+                data-price="9999">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/smartwatches.jpg.jpg" alt="Smartwatch">
+            <h3>Smartwatch</h3>
+            <p>Stay connected wherever you go.</p>
+            <p><strong>₹19,999</strong></p>
+
+            <button class="add-to-cart"
+                data-name="Smartwatch"
+                data-price="19999">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 TechMart. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
